@@ -12,6 +12,8 @@ Phân tích rủi ro automation:
 - Bảo mật: lộ API key hardcore trong test script hoặc xài thẳng dữ liệu thật
 
 Đề xuất cải thiện nếu có thêm thời gian:
+Nghiên cứu cách xuất ra Allure Report để có thể coi được report mà chỉ cần file html
+
 Task 1: Register user: thêm test case
 - Màn hình đăng nhập/đăng kí: ở phần đăng kí người dùng mà nhập mail không có "@"
 - Màn hình đăng kí: 
@@ -23,5 +25,7 @@ Thêm test case: verify có thể delete product khỏi giỏ hàng, nếu có t
 
 Task 5:
 Thêm test case: Verify sau khi delete account thì không còn đăng nhập được account đó nữa
+
+
 
 
