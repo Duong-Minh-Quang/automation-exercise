@@ -1,0 +1,28 @@
+# Maven build output
+target/
+!target/.gitkeep
+
+# Allure generated report/results (generated during execution)
+allure-report/
+allure-results/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Java
+*.class
+hs_err_pid*
+
+# Logs and runtime artifacts
+*.log
+screenshots/
+test-output/
+
+# OS
+.DS_Store
+Thumbs.db
